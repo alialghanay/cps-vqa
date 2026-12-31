@@ -166,7 +166,7 @@ timeout-decorator==0.5.0
 tinycss2==1.4.0
 tokenizers==0.21.0
 toml==0.10.2
-torch==2.7.0.dev20250116
+torch==2.13.0
 torchvision==0.22.0.dev20250116
 tornado==6.4.2
 tqdm==4.67.1
