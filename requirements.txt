@@ -168,7 +168,7 @@ tokenizers==0.21.0
 toml==0.10.2
 torch==2.7.0.dev20250116
 torchvision==0.22.0.dev20250116
-tornado==6.4.2
+tornado==6.6.1
 tqdm==4.67.1
 traitlets==5.14.3
 transformers==4.48.0
